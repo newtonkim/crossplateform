@@ -1,0 +1,104 @@
+// app global css in SCSS form
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+
+:root {
+  --q-primary: #26c2b0; // lighter teal
+  --q-secondary: #2c8c96;
+  --q-accent: #ffbe61; // brighter amber
+  --q-dark: #0f2430;
+  --q-positive: #42d6a0;
+  --q-negative: #f26b6b;
+  --q-info: #69c7e0;
+  --q-warning: #f7b53b;
+
+  --bg-gradient: linear-gradient(135deg, #103645 0%, #0f4150 45%, #0d2c35 100%);
+  --surface: rgba(20, 50, 60, 0.8);
+  --surface-alt: rgba(28, 63, 72, 0.92);
+}
+
+body {
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg-gradient);
+  color: #e8f4f7;
+  letter-spacing: 0.01em;
+}
+
+h1, h2, h3, h4, h5, h6,
+.text-h5, .text-h6 {
+  font-family: 'Space Grotesk', 'Manrope', sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.panel-card {
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.25);
+}
+
+.hero-card {
+  background: linear-gradient(145deg, rgba(15, 167, 160, 0.14), rgba(255, 181, 71, 0.14));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 320ms ease forwards;
+}
+
+.pressable {
+  transition: transform 120ms ease;
+}
+.pressable:active {
+  transform: scale(0.97);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+pre {
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 8px;
+  padding: 12px;
+  color: #dfe9ed;
+  overflow-x: auto;
+}
+
+.q-page {
+  background: transparent;
+}
+
+// Navigation drawer tweaks for better contrast
+.nav-drawer {
+  background: #f9fbfc;
+}
+.nav-active {
+  font-weight: 600;
+}
+.q-item:hover {
+  background: rgba(38, 194, 176, 0.12);
+}
+
+// Lighten input text and labels for dark surface
+.q-field__native,
+.q-placeholder,
+.q-field__label {
+  color: #f2f9fb !important;
+}
+
+.q-field__control {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.q-field__bottom {
+  color: #f2f9fb;
+}
